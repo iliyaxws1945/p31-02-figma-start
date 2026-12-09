@@ -15,7 +15,7 @@
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/SsJrYrawgmING1crIG6tut/%D1%84%D0%B8%D0%B3%D0%BC%D0%B0-%D0%B1%D1%80%D0%B0%D1%82%D0%B0%D0%BD?node-id=15-2&t=7K1hnqEk5ZmNolnu-1
 ```
 
 ## Условие
